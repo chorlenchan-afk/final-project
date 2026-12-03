@@ -1,0 +1,47 @@
+Date of entry: 2026-11-9
+What I've worked on: I tried to find data resource, browsed some municipalities website and subreddit. But it’s not that useful, then I found some public data platform
+What problems I encountered: hard to find relevant data from specific website
+What I learned: I can try to find data resource from open data platform
+Which resources did I use: municipalities website, subreddit, some open data platform
+
+Date of entry: 2026-11-14
+What I've worked on: I tried to find relevant data from open data platform. After searching and selecting, I find some very relevant data resource. Then I download it to see if its easy to deal with.
+What problems I encountered: It is difficult to know which dataset better for the project
+What I learned: quickly assess if the dataset is suitable for a project
+Which resources did I use: Our world in data
+
+Date of entry: 2026-11-15
+What I’ve worked on: I start to write first proposal, then I found that I need to define the Global North and the Global South. I search for how it usually defines, and find it usually defined by UNCTAD. Then I find a file for classification from UNCTAD website.
+What problems I encountered: there are different definition of the Global North and the Global South
+What I learned: how to use authoritative statistical documents to operationalize an concept
+Which resources did I use: UNCTAD website
+
+Date of entry: 2026-11-20
+What I’ve worked on: discuss first proposal with teacher, and teacher tell me I need to use a new library or method in the project and give me some advice.
+What problems I encountered: need to choose a new method but fits my data visualized need
+What I learned: search for what these library can do, and then I know if they fits my need
+Which resources did I use: tutorial, plotly express website
+
+Date of entry: 2026-11-27
+What I’ve worked on: start with Jupyter Notebook analysis. I tried to deal with the classification file
+What problems I encountered: the countries’ name not perfectly fits my other two files, and code they use is different
+What I learned: python have a library that can convert the country code
+Which resources did I use: pycountry library
+
+Date of entry: 2026-11-28
+What I’ve worked on: cleaned immigrants file and refugees file
+What problems I encountered: immigrants file have the value of all countries sum up that I can compared with it after cleaning, but refugees file didn’t have 
+What I learned: find the number of refugees each year from UNHCR where the data originally from, and find why there are difference between my data and UNHCR website
+Which resources did I use: UNHCR website
+
+Date of entry: 2026-11-29
+What I’ve worked on: analysis the data after cleaned
+What problems I encountered: when I calculated the proportion of immigrants/refugees, I found that only use “.sum()” after “.groupby” only give back one value each year not same sum each give for global north and global south respectively. So it cant be used for calculated proportion 
+What I learned: I can use “.transform(“sum”)” to make the give the result back to each row, both global north and global south have the value now, then calculation can work
+Which resources did I use: Pandas website
+
+Date of entry: 2026-11-30
+What I’ve worked on: visualize these data
+What problems I encountered: I found that the example code gave in the website only generate a small graph
+What I learned: I use “fig.update_...()” to add more things to the graph instead of changing the code already wrote
+Which resources did I use: plotly express website
